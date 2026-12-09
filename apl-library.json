@@ -1,20 +1,20 @@
 {
-  "name": "atomicwrites_homeassistant",
-  "package": "atomicwrites-homeassistant",
-  "version": "1.0.0",
-  "title": "مكتبة atomicwrites_homeassistant — مكتبة atomicwrites للغة APL للغة APL",
-  "description": "مكتبة atomicwrites للغة APL. كلمات عربية للغة APL تلف حزمة atomicwrites.",
-  "entry": "atomicwrites_homeassistant_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "atomicwrites-homeassistant"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "atomicwrites_homeassistant"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-atomicwrites_homeassistant"
+ "name": "atomicwrites_homeassistant",
+ "package": "atomicwrites-homeassistant",
+ "version": "1.0.0",
+ "title": "مكتبة atomicwrites_homeassistant للغة APL",
+ "description": "مكتبة atomicwrites للغة APL. كلمات عربية للغة APL تلف حزمة atomicwrites.",
+ "entry": "atomicwrites_homeassistant_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "atomicwrites-homeassistant"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "atomicwrites_homeassistant"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-atomicwrites_homeassistant"
 }
